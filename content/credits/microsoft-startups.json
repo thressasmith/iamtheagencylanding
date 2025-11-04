@@ -1,0 +1,11 @@
+{
+  "slug": "microsoft-startups",
+  "program": "Microsoft for Startups Founders Hub",
+  "value_usd": 150000,
+  "vendor_category": "Cloud Infrastructure",
+  "link": "https://www.microsoft.com/startups",
+  "requirements": "Early-stage startup building on Azure",
+  "duration": "2 years",
+  "notes": "Up to $150K Azure credits, GitHub Enterprise, Microsoft 365, Power Platform, and access to technical advisors. No funding requirement.",
+  "tags": ["cloud", "infrastructure", "startup", "developer-tools"]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "amber-grant",
+  "title": "Amber Grant for Women Entrepreneurs",
+  "amount": "$10,000",
+  "deadline": "2025-12-31",
+  "eligibility": [
+    "Woman-owned business",
+    "US-based",
+    "Any industry"
+  ],
+  "region": "United States",
+  "link": "https://www.ambergrantsforwomen.com",
+  "notes": "Monthly grant with one $25,000 grand prize awarded annually. No revenue requirements.",
+  "tags": ["women-owned", "monthly", "no-revenue-requirement"],
+  "description": "The Amber Grant is awarded monthly to one woman entrepreneur. At the end of each year, one of the 12 monthly winners receives an additional $25,000 grant.",
+  "howToQualify": [
+    "Be a woman entrepreneur or woman-led business",
+    "Based in the United States",
+    "Submit a compelling business story"
+  ],
+  "howToApply": [
+    "Visit the Amber Grant website",
+    "Complete the online application form",
+    "Pay the $15 application fee",
+    "Submit your business story (500 words or less)",
+    "Submit by the last day of each month"
+  ],
+  "timeline": "Applications accepted monthly. Winners announced within 2-3 weeks after month end.",
+  "tips": [
+    "Focus on your personal story and mission",
+    "Explain how the grant will help you grow",
+    "Keep your story concise and impactful",
+    "Submit early in the month to avoid last-minute technical issues"
+  ]
+}

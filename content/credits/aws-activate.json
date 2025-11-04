@@ -1,0 +1,11 @@
+{
+  "slug": "aws-activate",
+  "program": "AWS Activate",
+  "value_usd": 100000,
+  "vendor_category": "Cloud Infrastructure",
+  "link": "https://aws.amazon.com/activate",
+  "requirements": "Venture-backed startup or accelerator/incubator member",
+  "duration": "2 years",
+  "notes": "Up to $100K in AWS credits plus technical support, training, and exclusive offers. Amount varies by program tier.",
+  "tags": ["cloud", "infrastructure", "startup", "accelerator"]
+}
