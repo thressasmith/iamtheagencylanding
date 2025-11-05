@@ -1,0 +1,11 @@
+{
+  "slug": "google-cloud-startup",
+  "program": "Google Cloud for Startups",
+  "value_usd": 200000,
+  "vendor_category": "Cloud Infrastructure",
+  "link": "https://cloud.google.com/startup",
+  "requirements": "Pre-seed to Series A startup, less than $5M raised",
+  "duration": "2 years",
+  "notes": "$200K in Google Cloud credits plus Firebase, Google Workspace, and technical support. Must be referred by partner or meet self-service criteria.",
+  "tags": ["cloud", "infrastructure", "startup", "ai-ml"]
+}

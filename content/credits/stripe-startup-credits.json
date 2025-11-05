@@ -1,0 +1,11 @@
+{
+  "slug": "stripe-startup-credits",
+  "program": "Stripe Startup Credits",
+  "value_usd": 5000,
+  "vendor_category": "Payment Processing",
+  "link": "https://stripe.com/startups",
+  "requirements": "New to Stripe, associated with partner program or accelerator",
+  "duration": "1 year or until credits exhausted",
+  "notes": "$5K-$20K in processing fee credits depending on partner tier. Waives transaction fees up to credit limit.",
+  "tags": ["payments", "fintech", "startup", "e-commerce"]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "fedex-small-business-grant",
+  "title": "FedEx Small Business Grant",
+  "amount": "$50,000",
+  "deadline": "2025-05-15",
+  "eligibility": [
+    "US-based small business",
+    "In operation for at least 6 months",
+    "Any industry"
+  ],
+  "region": "United States",
+  "link": "https://smallbusinessgrant.fedex.com",
+  "notes": "Grand prize $50K plus additional prizes. Includes public voting component. Free to apply.",
+  "tags": ["small-business", "contest", "public-voting"],
+  "description": "The FedEx Small Business Grant Contest awards over $250,000 in grants annually to help small businesses grow. Includes grand prize, runner-up prizes, and public vote winner.",
+  "howToQualify": [
+    "US-based small business",
+    "Operating for at least 6 months",
+    "Revenue under $150K annually",
+    "Any industry or sector"
+  ],
+  "howToApply": [
+    "Create an account on the FedEx Small Business portal",
+    "Complete your business profile",
+    "Submit your entry story (describe your business and growth plans)",
+    "Share your entry link for public voting",
+    "Finalists pitch to judging panel"
+  ],
+  "timeline": "Applications typically open February-March. Public voting April. Top 10 finalists announced May. Grand prize winner announced June.",
+  "tips": [
+    "Tell a compelling personal story about your business",
+    "Mobilize your community for public voting phase",
+    "Use social media to promote your entry",
+    "Prepare a strong pitch if selected as finalist"
+  ]
+}

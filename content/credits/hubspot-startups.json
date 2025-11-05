@@ -1,0 +1,11 @@
+{
+  "slug": "hubspot-startups",
+  "program": "HubSpot for Startups",
+  "value_usd": 50000,
+  "vendor_category": "Marketing & Sales",
+  "link": "https://www.hubspot.com/startups",
+  "requirements": "Early-stage startup (<$2M funding or <3 years old), partner referral",
+  "duration": "1 year (90% discount)",
+  "notes": "Up to 90% off HubSpot's Sales, Marketing, Service, and CMS hubs. Requires partner organization affiliation or participation in qualifying accelerator.",
+  "tags": ["crm", "marketing", "sales", "startup"]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "nase-growth-grant",
+  "title": "NASE Growth Grant",
+  "amount": "$4,000",
+  "deadline": "2025-06-30",
+  "eligibility": [
+    "NASE member",
+    "Micro-business (10 or fewer employees)",
+    "US-based",
+    "In business for at least 1 year"
+  ],
+  "region": "United States",
+  "link": "https://www.nase.org/about-us/nase-benefits/grants",
+  "notes": "Quarterly grants for marketing, advertising, hiring, expansion, or equipment. Requires NASE membership ($120/year).",
+  "tags": ["micro-business", "quarterly", "membership-required"],
+  "description": "The NASE Growth Grant program provides financial assistance to help micro-businesses grow through marketing, expansion, hiring, or purchasing equipment.",
+  "howToQualify": [
+    "Active NASE member in good standing",
+    "Business with 10 or fewer employees",
+    "At least 1 year in operation",
+    "US-based business"
+  ],
+  "howToApply": [
+    "Join NASE (if not already a member)",
+    "Log in to your NASE member portal",
+    "Complete the grant application",
+    "Explain how you'll use the funds to grow",
+    "Submit by quarterly deadlines"
+  ],
+  "timeline": "Quarterly deadlines: March 31, June 30, September 30, December 31. Winners announced 6-8 weeks after deadline.",
+  "tips": [
+    "Be specific about how funds will drive growth",
+    "Include concrete metrics and goals",
+    "Leverage your NASE membership resources while applying",
+    "Submit early to avoid technical issues"
+  ]
+}
